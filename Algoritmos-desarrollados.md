@@ -9,5 +9,5 @@ El siguiente botón que aparece en la ventana inicial del juego es el de _"Help"
 El botón _"Credits"_ al presionarlo muestra toda la información de dónde se creó el juego, el o los lenguajes de programación utilizados, los programadores, versión del programa y los módulos utilizados.
 Para finalizar el botón de _"Exit"_ funciona para la finalización del juego, a la hora de presionarlo aparecerá una pequeña ventana emergente preguntando si en realidad desea salir del juego, con dos botones de ok y cancelar.
 
-# Builder
+## Builder
 Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utilización de vario constructores. En este caso se utilizan para poder crear los controles de los diferentes jugadores.
