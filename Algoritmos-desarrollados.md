@@ -11,3 +11,6 @@ Para finalizar el botón de _"Exit"_ funciona para la finalización del juego, a
 
 ## Builder
 Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utilización de vario constructores. En este caso se utilizan para poder crear los controles de los diferentes jugadores.
+
+## Server
+El servidor por medio de sockets manda mensajes hacia el cliente, los cuales hacen que los challenges sean escogidos aleatoriamente, además de eso recibe mensajes para mantener el control de cuales jugadores han tomado un token, el servidor es simple y está hecho en JAVA.
