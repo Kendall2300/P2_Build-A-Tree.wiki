@@ -1,1 +1,1 @@
-![Trabajando](https://monitosexperiences.files.wordpress.com/2017/02/enconstruccion21.gif)
+![Diagrama](https://i.pinimg.com/originals/8c/9e/db/8c9edbdb11c508820414ec9aba540cc1.png
