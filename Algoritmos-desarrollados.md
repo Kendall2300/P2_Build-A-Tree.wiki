@@ -1,4 +1,3 @@
-![Trabajando](https://monitosexperiences.files.wordpress.com/2017/02/enconstruccion21.gif)
 ## Ventana de Inicio 
 La aplicación consta de una ventana principal, en la cual aparecen varios botones que guiarán y ejecutarán diferentes acciones al presionarlos.
 El primer botón que aparece es el de _"play"_, al presionarlo abre otra ventana donde se elige si se crea el servidor o se une a un servidor ya creado, para unirse a un servidor ya creado es necesario escribir la dirección IP del servidor para ingresar; antes de poder unirse o crear un servidor para jugar es necesario **escribir un apodo o nickname en el cuadro de texto correspondiente**.
